@@ -7,7 +7,7 @@ Google Business Profile（GBP）に投稿されたレビューを自動収集し
 | アカウント | メールアドレス | 役割 |
 |-----------|--------------|------|
 | **APIアカウント** | `yk110303@gmail.com` | GCPプロジェクト（`oaky-gmb`）のオーナー。GBP API の審査・承認を受けたアカウント。 |
-| **GBPアカウント** | `kutikomikannri02@gmail.com` | Google Business Profile を実際に管理するアカウント。21店舗を管理。 |
+| **GBPアカウント** | `kutikomikannri02@gmail.com` | Google Business Profile を実際に管理するアカウント。52店舗を管理（2026-12-14時点）。 |
 
 ---
 
